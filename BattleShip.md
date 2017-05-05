@@ -1,0 +1,1 @@
+Exactly like the board game called battle ship.
