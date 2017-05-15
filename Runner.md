@@ -1,0 +1,1 @@
+This game is made by Ashton Voehl. The main purpose of the game is to practice using threads from thejavaHub tutorial series. The goal of the game is to navigate a square from an enemy square for the longest amount of time.
