@@ -1,0 +1,1 @@
+This package has all of the Video notes made by Ashton Voehl. The notes contain everything from the java hub tutorial.
