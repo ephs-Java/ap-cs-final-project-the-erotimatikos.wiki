@@ -1,1 +1,1 @@
-Exactly like the board game called battle ship.
+Exactly like the board game called battle ship. This game will be built in the near future by Ashton.
